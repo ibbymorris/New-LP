@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Geist:wght@100..900&family=Victor+Serif:ital,wght@0,100..900;1,100..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Geist", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Victor Serif", ui-serif, Georgia, serif;
+}
+
+@layer base {
+  body {
+    @apply bg-white text-[#0a0a0a] antialiased overflow-x-hidden;
+  }
+}
+
+.wireframe-circle {
+  position: absolute;
+  border: 1px solid rgba(0,0,0,0.06);
+  border-radius: 50%;
+  top: 25%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  z-index: -1;
+}
+
+@keyframes blink { 
+  50% { opacity: 0; } 
+}
+.animate-blink { 
+  animation: blink 1s step-end infinite; 
+}
